@@ -15,7 +15,7 @@ A mobile-first Next.js storefront with an evidence-first recommendation flow. Vi
 ## Run locally
 1. Install Node.js 24 or newer for the built-in SQLite local account store. Install JDK 21, Maven 3.9+, and MySQL 8 only if running the Spring backend.
 2. Run `mysql -u root -p < database/schema.sql`, then `mysql -u root -p < database/sample_products.sql`, `mysql -u root -p < database/apple_products.sql`, and `mysql -u root -p < database/auth_schema.sql`.
-3. Copy `.env.example` values into your shell or IDE environment. For local account login, leave `AUTH_API_URL` empty. For the Spring backend, set `DB_PASSWORD` and optionally `GEMINI_API_KEY`, then set `AUTH_API_URL=http://localhost:8080`.
+3. Configure environment variables in your shell or IDE; do not commit files containing local credentials. For local account login, leave `AUTH_API_URL` empty. For the Spring backend, set `DB_PASSWORD` and optionally `GEMINI_API_KEY`, then set `AUTH_API_URL=http://localhost:8080`.
 4. From `backend/`, run `mvn spring-boot:run`.
 5. Run `pnpm dev` from the project root and open `http://localhost:3000`.
 6. Run `mvn test` from `backend/`.
