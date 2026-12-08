@@ -13,8 +13,6 @@ __v0_jsx-dev-runtime.ts
 # Common ignores
 node_modules
 .next/
-.netlify/
 .local-data/
 .DS_Store
 .pnpm-store/
-netlify-deploy-staging/
